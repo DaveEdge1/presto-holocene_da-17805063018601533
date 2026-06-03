@@ -4,7 +4,7 @@ vars_to_reconstruct:
   - tas
 time_resolution: 200
 maximum_resolution: 200
-prior_window: 5200
+prior_window: 2000
 prior_mean_always_0: false
 assimate_together: true
 localization_radius: null
